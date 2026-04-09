@@ -1,0 +1,16 @@
+{
+  "name": "excal-server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=1234 YPERSISTENCE=./.yjs-storage node ../node_modules/y-websocket/bin/server.cjs",
+    "start": "PORT=1234 YPERSISTENCE=./.yjs-storage node ../node_modules/y-websocket/bin/server.cjs"
+  },
+  "dependencies": {
+    "y-websocket": "^2.0.4",
+    "y-leveldb": "^0.1.2",
+    "yjs": "^13.6.18",
+    "lib0": "^0.2.94"
+  }
+}
