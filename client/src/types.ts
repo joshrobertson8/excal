@@ -1,7 +1,10 @@
 export type ElementType =
-  | 'rect' | 'ellipse' | 'diamond' | 'line' | 'arrow' | 'freedraw' | 'text';
+  | 'rect' | 'ellipse' | 'diamond' | 'line' | 'arrow' | 'freedraw' | 'text'
+  | 'highlighter' | 'sticky' | 'frame';
 
-export type Tool = ElementType | 'select' | 'hand' | 'eraser';
+export type Tool = ElementType | 'select' | 'hand' | 'eraser' | 'laser';
+
+export type ToolbarPosition = 'top' | 'bottom' | 'left' | 'right';
 
 export interface Element {
   id: string;
@@ -21,6 +24,9 @@ export interface Element {
   opacity: number;
   angle: number;
   seed: number;
+  locked?: boolean;
+  rx?: number; // rounded corner radius for rects
+  z?: number;
 }
 
 export interface Viewport {
@@ -37,4 +43,5 @@ export interface Style {
   roughness: number;
   opacity: number;
   fontSize: number;
+  rx: number;
 }
